@@ -1,0 +1,10 @@
+project_root: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Proyecto_clasificacion_reviews_ruido"
+
+data_bases_root: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Data_bases"
+reviews_all_path: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Data_bases\\booking_reviews_final.csv"
+train_labeled_path: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Data_bases\\base_entrenamiento_etiquetada_ruido_v5.csv"
+
+outputs:
+  processed_dir: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Proyecto_clasificacion_reviews_ruido\\data\\processed"
+  models_dir: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Proyecto_clasificacion_reviews_ruido\\models"
+  reports_dir: "D:\\OneDrive\\Data Projects\\Proyectos ecosistemas\\Proyecto_clasificacion_reviews_ruido\\reports"
