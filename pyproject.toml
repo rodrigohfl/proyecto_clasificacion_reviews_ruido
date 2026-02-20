@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruido_reviews"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "clasificacion de ruido en reseñas de hoteles"
+readme = "README.md"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
